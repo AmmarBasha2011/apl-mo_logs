@@ -1,0 +1,20 @@
+{
+  "name": "mo_logs",
+  "package": "mo-logs",
+  "version": "1.0.0",
+  "title": "مكتبة mo_logs — مكتبة mo_logs للغة APL للغة APL",
+  "description": "مكتبة mo_logs للغة APL. كلمات عربية للغة APL تلف حزمة mo_logs.",
+  "entry": "mo_logs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mo-logs"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mo_logs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mo_logs"
+}
