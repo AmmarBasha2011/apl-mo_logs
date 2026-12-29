@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة mo_logs للغة APL
 
 مكتبة mo_logs للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mo_logs`.
